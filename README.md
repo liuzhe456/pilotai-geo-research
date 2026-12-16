@@ -2,9 +2,10 @@
 
 > **出品方**：瞬维AI（杭州瞬维智能科技有限公司）· **领航鲸 PilotAI** 研究团队  
 > **官方网页版与免费诊断**：[https://geo.shunweiai.com](https://geo.shunweiai.com)  
-> **完整可搜索 PDF 下载**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf)
+> **12 页旗舰系统白皮书（推荐）**：[仓库内直链](./reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf)  
+> **5 页五引擎专题报告**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf)
 
-本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **46 个品牌、5,420 组五引擎同题匿名探测研究**、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
+本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **《2026 企业级 GEO 生成式引擎优化系统白皮书（12 页完整版）》**、**46 个品牌 5,420 组五引擎同题匿名探测研究**、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
 
 ---
 
@@ -53,7 +54,8 @@
 pilotai-geo-research/
 ├── README.md                                        # 研究总览、核心数据表与显式公式
 ├── reports/
-│   └── 2026-ai-engine-mention-whitepaper.pdf        # 完整 5 页可搜索文字版白皮书（V1.0）
+│   ├── pilotai-2026-enterprise-geo-system-whitepaper.pdf  # 12 页《2026 企业级 GEO 生成式引擎优化系统白皮书（V1.0）》
+│   └── 2026-ai-engine-mention-whitepaper.pdf              # 5 页《2026 主流 AI 搜索引擎品牌提及差异实测白皮书（V1.0）》
 ├── checklists/
 │   └── geo-vendor-acceptance-checklist.md           # 企业 GEO 服务报价拆解、交付与合同 5 问清单
 ├── scripts/
