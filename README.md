@@ -88,3 +88,4 @@ python3 scripts/macro_mention_rate.py --input your_probes.csv --min-groups 20
 - 产品官网与免费诊断：[https://geo.shunweiai.com](https://geo.shunweiai.com)
 - 公开套餐与权益：[https://geo.shunweiai.com/pricing](https://geo.shunweiai.com/pricing)
 - 延伸研究：[GEO 服务商怎么选](https://geo.shunweiai.com/learn/how-to-choose-geo-vendor) ｜ [AI 引用来源核验指南](https://geo.shunweiai.com/learn/ai-citation-link-audit) ｜ [AI 爬虫与 robots.txt 指南](https://geo.shunweiai.com/learn/ai-crawler-robots)
+- 外部技术专栏镜像：[腾讯云开发者社区（五引擎 5,420 组实测）](https://cloud.tencent.com/developer/article/2812906) ｜ [火山引擎开发者社区（采集与四级核验专栏）](https://developer.volcengine.com/user/3304453962474890/articles)
