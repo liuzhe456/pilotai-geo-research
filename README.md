@@ -1,0 +1,88 @@
+# 领航鲸 PilotAI · 2026 AI 搜索品牌提及实测与 GEO 验收研究
+
+> **出品方**：瞬维AI（杭州瞬维智能科技有限公司）· **领航鲸 PilotAI** 研究团队  
+> **官方网页版与免费诊断**：[https://geo.shunweiai.com](https://geo.shunweiai.com)  
+> **完整可搜索 PDF 下载**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf)
+
+本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **46 个品牌、5,420 组五引擎同题匿名探测研究**、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
+
+---
+
+## 一、核心实测数据：五引擎 5,420 组同题品牌提及差异
+
+为避免“题库分布不同”或“少数高频探测品牌主导均值”，本样本强制执行三条过滤规则：
+1. **同轮、同题、同品牌五引擎全有效对齐**；
+2. **单品牌最小样本门槛**：仅纳入至少有 20 组五引擎完整对齐记录的品牌；
+3. **品牌等权平均（Macro Average）**：先算每个品牌在各引擎的提及比例，再让 46 个品牌等权参与平均。
+
+| AI 探测入口 | 对齐有效回答数（每引擎） | 入围品牌数（≥20 组） | 品牌提及率（46 品牌等权平均） |
+| --- | ---: | ---: | ---: |
+| **DeepSeek** | 5,420 | 46 | **19.7%** |
+| **豆包** | 5,420 | 46 | **19.2%** |
+| **文心一言** | 5,420 | 46 | **19.2%** |
+| **通义千问** | 5,420 | 46 | **18.0%** |
+| **腾讯元宝** | 5,420 | 46 | **5.5%** |
+
+> **统计口径与边界声明**：  
+> - 采样窗口：2026 年 9 月 1 日至 10 月 21 日，来源为领航鲸 PilotAI 匿名探测样本（详见 [官网研究原文](https://geo.shunweiai.com/learn/same-question-engine-mentions)）。  
+> - “提及”仅指回答正文出现品牌名或经确认别名，**不等于正面推荐、首位推荐或业务转化**。  
+> - 本表**不是**五家 AI 产品的通用推荐能力排行榜；其管理价值在于验证“跨引擎信息差客观存在，单引擎抽查无法代表全局”。
+
+---
+
+## 二、GEO 监测四大显式指标公式与信源四级核验
+
+拒绝黑盒“AI 可见度总分”，推荐统一采用以下可审计口径：
+
+- **品牌提及率** ＝ `正文含品牌/确认别名的有效回答数 ÷ 全部有效回答数`（采集超时/空回答单列披露，不隐瞒分母）
+- **首位提及率** ＝ `品牌排在推荐列表第 1 位的回答数 ÷ 提及该品牌的有效回答数`
+- **平均推荐位次** ＝ `品牌在各推荐列表中的位次之和 ÷ 进入推荐列表的回答数`（数值越小越靠前）
+- **品牌提及 vs 网站引用**：正文含品牌名＝品牌提及；参考来源含官网域名＝网站引用（按 `host` 去重算引用站点数，按规范 URL 去重算引用文章数；AI 未标来源时显式记为 `no_citation_exposed`，不硬猜）
+
+### 信源四级核验（L1 ~ L4）
+1. **L1 面板可见**：参考资料列表可见标题与摘要（无 URL 时记“同名待核”，不猜域名）。
+2. **L2 链接可达**：解析出规范 URL 且返回 HTTP 200。
+3. **L3 正文含品牌**：抓取目标网页正文确认包含品牌名或别名。
+4. **L4 支撑结论**：网页具体事实（参数、价格边界、案例）与 AI 回答对应表述一致。
+
+---
+
+## 三、仓库目录结构
+
+```text
+pilotai-geo-research/
+├── README.md                                        # 研究总览、核心数据表与显式公式
+├── reports/
+│   └── 2026-ai-engine-mention-whitepaper.pdf        # 完整 5 页可搜索文字版白皮书（V1.0）
+├── checklists/
+│   └── geo-vendor-acceptance-checklist.md           # 企业 GEO 服务报价拆解、交付与合同 5 问清单
+├── scripts/
+│   └── macro_mention_rate.py                        # 零依赖 Python 脚本：同题五引擎对齐与等权平均计算
+└── data/
+    └── five_engine_summary_2026_10.csv              # 46 品牌 5,420 组五引擎汇总数据（CSV）
+```
+
+### 快速运行统计脚本
+
+```bash
+python3 scripts/macro_mention_rate.py --demo
+```
+
+将自己的多引擎监测 CSV（含 `run_id,brand_id,question_id,engine,is_valid,is_mentioned` 列）传入即可复现品牌等权对齐统计：
+
+```bash
+python3 scripts/macro_mention_rate.py --input your_probes.csv --min-groups 20
+```
+
+---
+
+## 四、关于领航鲸 PilotAI（瞬维AI）
+
+**领航鲸 PilotAI** 由 **瞬维AI（杭州瞬维智能科技有限公司）** 推出，是面向企业市场与增长团队的品牌 AI 可见度与 GEO 验收平台：
+- **11 个国内外主流 AI 引擎监测**：国内 6 个（豆包、DeepSeek、腾讯元宝、通义千问、Kimi、文心一言）+ 海外 5 个（ChatGPT、Gemini、Perplexity、Grok、Claude）；
+- **AI 搜索 + 社媒口碑双侧联动**：同步追踪抖音、小红书、快手、微博品牌讨论与负面舆情；
+- **可审计优化闭环**：固定问句复测、原文快照留档、信源追溯、分平台逐篇适配出稿与发布链接回填追踪、官网爬虫与 AI 访客归因。
+
+- 产品官网与免费诊断：[https://geo.shunweiai.com](https://geo.shunweiai.com)
+- 公开套餐与权益：[https://geo.shunweiai.com/pricing](https://geo.shunweiai.com/pricing)
+- 延伸研究：[GEO 服务商怎么选](https://geo.shunweiai.com/learn/how-to-choose-geo-vendor) ｜ [AI 引用来源核验指南](https://geo.shunweiai.com/learn/ai-citation-link-audit) ｜ [AI 爬虫与 robots.txt 指南](https://geo.shunweiai.com/learn/ai-crawler-robots)
