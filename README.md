@@ -2,8 +2,8 @@
 
 > **出品方**：瞬维AI（杭州瞬维智能科技有限公司）· **领航鲸 PilotAI** 研究团队  
 > **官方网页版与免费诊断**：[https://geo.shunweiai.com](https://geo.shunweiai.com)  
-> **12 页旗舰系统白皮书（推荐）**：[仓库内直链](./reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf)  
-> **5 页五引擎专题报告**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf)
+> **12 页旗舰系统白皮书（推荐）**：[仓库内直链](./reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107913571/%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI-2026%E4%BC%81%E4%B8%9A%E7%BA%A7GEO%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E7%99%BD%E7%9A%AE%E4%B9%A6)  
+> **5 页五引擎专题报告**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107820536/2026%E4%B8%BB%E6%B5%81AI%E6%90%9C%E7%B4%A2GEO%E6%8F%90%E5%8F%8A%E5%AE%9E%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6%E7%99%BD%E7%9A%AE%E4%B9%A6-%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI)
 
 本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **《2026 企业级 GEO 生成式引擎优化系统白皮书（12 页完整版）》**、**46 个品牌 5,420 组五引擎同题匿名探测研究**、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
 
