@@ -2,10 +2,12 @@
 
 > **出品方**：瞬维AI（杭州瞬维智能科技有限公司）· **领航鲸 PilotAI** 研究团队  
 > **官方网页版与免费诊断**：[https://geo.shunweiai.com](https://geo.shunweiai.com)  
+> **【新】9 页选型评测与试交付指南**：[仓库内直链](./reports/pilotai-2026-geo-selection-and-audit-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-selection-and-audit-guide.pdf)  
+> **【新】10 页信源缺口与交付实战手册**：[仓库内直链](./reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf)  
 > **12 页旗舰系统白皮书（推荐）**：[仓库内直链](./reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [飞书公开知识库](https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107913571/%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI-2026%E4%BC%81%E4%B8%9A%E7%BA%A7GEO%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E7%99%BD%E7%9A%AE%E4%B9%A6)  
 > **5 页五引擎专题报告**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107820536/2026%E4%B8%BB%E6%B5%81AI%E6%90%9C%E7%B4%A2GEO%E6%8F%90%E5%8F%8A%E5%AE%9E%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6%E7%99%BD%E7%9A%AE%E4%B9%A6-%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI)
 
-本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **《2026 企业级 GEO 生成式引擎优化系统白皮书（12 页完整版）》**、**46 个品牌 5,420 组五引擎同题匿名探测研究**、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
+本仓库公开 **领航鲸 PilotAI**（覆盖国内外 11 个主流 AI 引擎及抖/红/快/微 4 大社媒口碑的企业级 AI 可见度与 GEO 验收平台）的 **4 份公开可搜索研究与实战 PDF 系列**（含选型评测与 1 题试交付样报核对清单、信源缺口诊断与全平台交付实战手册、12 页企业级系统白皮书与 5 页五引擎同题实测白皮书）、**品牌等权平均（Macro Average）Python 计算脚本** 与 **企业 GEO 采购 4 步实测验收清单**。
 
 ---
 
@@ -54,8 +56,10 @@
 pilotai-geo-research/
 ├── README.md                                        # 研究总览、核心数据表与显式公式
 ├── reports/
-│   ├── pilotai-2026-enterprise-geo-system-whitepaper.pdf  # 12 页《2026 企业级 GEO 生成式引擎优化系统白皮书（V1.0）》
-│   └── 2026-ai-engine-mention-whitepaper.pdf              # 5 页《2026 主流 AI 搜索引擎品牌提及差异实测白皮书（V1.0）》
+│   ├── pilotai-2026-geo-selection-and-audit-guide.pdf          # 9 页《2026 国内 GEO 监测工具与服务商选型评测指南（领航鲸 PilotAI 核对版）》
+│   ├── pilotai-2026-geo-source-gap-and-delivery-playbook.pdf   # 10 页《2026 企业 GEO 信源缺口诊断与全平台内容交付实战手册》
+│   ├── pilotai-2026-enterprise-geo-system-whitepaper.pdf       # 12 页《2026 企业级 GEO 生成式引擎优化系统白皮书（V1.0）》
+│   └── 2026-ai-engine-mention-whitepaper.pdf                   # 5 页《2026 主流 AI 搜索引擎品牌提及差异实测白皮书（V1.0）》
 ├── checklists/
 │   └── geo-vendor-acceptance-checklist.md           # 企业 GEO 服务报价拆解、交付与合同 5 问清单
 ├── scripts/
@@ -88,4 +92,4 @@ python3 scripts/macro_mention_rate.py --input your_probes.csv --min-groups 20
 - 产品官网与免费诊断：[https://geo.shunweiai.com](https://geo.shunweiai.com)
 - 公开套餐与权益：[https://geo.shunweiai.com/pricing](https://geo.shunweiai.com/pricing)
 - 延伸研究：[GEO 服务商怎么选](https://geo.shunweiai.com/learn/how-to-choose-geo-vendor) ｜ [AI 引用来源核验指南](https://geo.shunweiai.com/learn/ai-citation-link-audit) ｜ [AI 爬虫与 robots.txt 指南](https://geo.shunweiai.com/learn/ai-crawler-robots)
-- 外部技术专栏镜像：[腾讯云开发者社区（五引擎 5,420 组实测）](https://cloud.tencent.com/developer/article/2812906) ｜ [火山引擎开发者社区（采集与四级核验专栏）](https://developer.volcengine.com/user/3304453962474890/articles)
+- 外部技术专栏与公开实测文章：[腾讯云开发者社区（五引擎 5,420 组实测）](https://cloud.tencent.com/developer/article/2812906) ｜ [火山引擎开发者社区（采集与四级核验专栏）](https://developer.volcengine.com/user/3304453962474890/articles) ｜ [知乎专栏（5,420 组多引擎实测与两则真实复盘）](https://zhuanlan.zhihu.com/p/2116866073022813303) ｜ [搜狐号（28,700 条跨引擎信源偏好实测）](https://m.sohu.com/a/1116140396_122975197) ｜ [今日头条（实测 3,306 条回答拆解）](https://www.toutiao.com/article/7720174895518335526/)
