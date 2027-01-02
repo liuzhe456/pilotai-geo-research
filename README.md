@@ -2,11 +2,13 @@
 
 > **出品方**：瞬维AI（杭州瞬维智能科技有限公司）· **领航鲸 PilotAI** 研究团队  
 > **官方网页版与免费诊断**：[https://geo.shunweiai.com](https://geo.shunweiai.com) ｜ **WorkBuddy / Codex 对话技能下载中心**：[https://geo.shunweiai.com/download](https://geo.shunweiai.com/download)  
-> **【新】8 页对话式 GEO 自动化运营实战指南（WorkBuddy / Codex）**：[仓库内直链](./reports/pilotai-conversational-geo-assistant-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-conversational-geo-assistant-guide.pdf)  
-> **8 页中小企业低成本 GEO 获客与避坑指南**：[仓库内直链](./reports/pilotai-sme-geo-growth-and-pitfall-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-sme-geo-growth-and-pitfall-guide.pdf)  
-> **8 页八大重点行业题库与可引用性评估指南**：[仓库内直链](./reports/pilotai-industry-geo-prompts-and-citability-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-industry-geo-prompts-and-citability-guide.pdf)  
-> **9 页选型评测与试交付指南**：[仓库内直链](./reports/pilotai-2026-geo-selection-and-audit-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-selection-and-audit-guide.pdf)  
-> **10 页信源缺口与交付实战手册**：[仓库内直链](./reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf)  
+> **【新】5 页 2027 国内 GEO 监测工具与计费对照指南**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-2027-geo-monitoring-tools-and-pricing-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2027-geo-monitoring-tools-and-pricing-guide.pdf)  
+> **【新】5 页 2027 企业采购 GEO 合同验收标准与对账手册**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-2027-geo-contract-acceptance-and-vendor-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2027-geo-contract-acceptance-and-vendor-guide.pdf)  
+> **5 页对话式 GEO 自动化运营实战指南（WorkBuddy / Codex）**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-conversational-geo-assistant-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-conversational-geo-assistant-guide.pdf)  
+> **5 页中小企业低成本 GEO 获客与避坑指南**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-sme-geo-growth-and-pitfall-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-sme-geo-growth-and-pitfall-guide.pdf)  
+> **6 页八大重点行业题库与可引用性评估指南**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-industry-geo-prompts-and-citability-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-industry-geo-prompts-and-citability-guide.pdf)  
+> **5 页选型评测与试交付指南**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-2026-geo-selection-and-audit-guide.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-selection-and-audit-guide.pdf)  
+> **5 页信源缺口与交付实战手册**：[GitHub Pages 直链](https://liuzhe456.github.io/pilotai-geo-research/reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-geo-source-gap-and-delivery-playbook.pdf)  
 > **12 页旗舰系统白皮书（推荐）**：[仓库内直链](./reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/pilotai-2026-enterprise-geo-system-whitepaper.pdf) ｜ [飞书公开知识库](https://ucnjzct6q1p2.feishu.cn/wiki/VSyswzeT3iol6jkUVLFciWkqn5c) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107913571/%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI-2026%E4%BC%81%E4%B8%9A%E7%BA%A7GEO%E7%94%9F%E6%88%90%E5%BC%8F%E5%BC%95%E6%93%8E%E4%BC%98%E5%8C%96%E7%B3%BB%E7%BB%9F%E7%99%BD%E7%9A%AE%E4%B9%A6)  
 > **5 页五引擎专题报告**：[仓库内直链](./reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [官网免登录直链](https://geo.shunweiai.com/reports/2026-ai-engine-mention-whitepaper.pdf) ｜ [Scribd 在线阅读](https://www.scribd.com/document/1107820536/2026%E4%B8%BB%E6%B5%81AI%E6%90%9C%E7%B4%A2GEO%E6%8F%90%E5%8F%8A%E5%AE%9E%E6%B5%8B%E4%B8%8E%E9%AA%8C%E6%94%B6%E7%99%BD%E7%9A%AE%E4%B9%A6-%E9%A2%86%E8%88%AA%E9%B2%B8PilotAI)
 
@@ -59,11 +61,13 @@
 pilotai-geo-research/
 ├── README.md                                        # 研究总览、核心数据表与显式公式
 ├── reports/
-│   ├── pilotai-conversational-geo-assistant-guide.pdf          # 8 页《对话式 GEO 自动化运营实战指南（WorkBuddy / Codex 实战版）》
-│   ├── pilotai-sme-geo-growth-and-pitfall-guide.pdf            # 8 页《中小企业低成本 GEO 获客与避坑指南（领航鲸 PilotAI 实战版）》
-│   ├── pilotai-industry-geo-prompts-and-citability-guide.pdf   # 8 页《八大重点行业 GEO 监测题库、高引信源图谱与稿件可引用性评估指南（领航鲸 PilotAI 实战版）》
-│   ├── pilotai-2026-geo-selection-and-audit-guide.pdf          # 9 页《2026 国内 GEO 监测工具与服务商选型评测指南（领航鲸 PilotAI 核对版）》
-│   ├── pilotai-2026-geo-source-gap-and-delivery-playbook.pdf   # 10 页《2026 企业 GEO 信源缺口诊断与全平台内容交付实战手册》
+│   ├── pilotai-2027-geo-monitoring-tools-and-pricing-guide.pdf # 5 页《2027 国内 GEO 监测工具怎么选？7 款主流平台豆包覆盖、固定问句容量、超出计费与单独采购对照指南》
+│   ├── pilotai-2027-geo-contract-acceptance-and-vendor-guide.pdf # 5 页《2027 企业采购 GEO 服务验收标准与对账手册》
+│   ├── pilotai-conversational-geo-assistant-guide.pdf          # 5 页《对话式 GEO 自动化运营实战指南（WorkBuddy / Codex 实战版）》
+│   ├── pilotai-sme-geo-growth-and-pitfall-guide.pdf            # 5 页《中小企业低成本 GEO 获客与避坑指南（领航鲸 PilotAI 实战版）》
+│   ├── pilotai-industry-geo-prompts-and-citability-guide.pdf   # 6 页《八大重点行业 GEO 监测题库、高引信源图谱与稿件可引用性评估指南（领航鲸 PilotAI 实战版）》
+│   ├── pilotai-2026-geo-selection-and-audit-guide.pdf          # 5 页《国内 GEO 监测工具与服务商选型评测指南（领航鲸 PilotAI 核对版）》
+│   ├── pilotai-2026-geo-source-gap-and-delivery-playbook.pdf   # 5 页《企业 GEO 信源缺口诊断与全平台内容交付实战手册》
 │   ├── pilotai-2026-enterprise-geo-system-whitepaper.pdf       # 12 页《2026 企业级 GEO 生成式引擎优化系统白皮书（V1.0）》
 │   └── 2026-ai-engine-mention-whitepaper.pdf                   # 5 页《2026 主流 AI 搜索引擎品牌提及差异实测白皮书（V1.0）》
 ├── checklists/
